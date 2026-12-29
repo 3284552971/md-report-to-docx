@@ -1,0 +1,4 @@
+interface:
+  display_name: "Markdown 报告转 Word"
+  short_description: "按个人默认学术格式将 Markdown 报告转换并校验为 DOCX"
+  default_prompt: "Use $md-report-to-docx to convert this Markdown report into a polished DOCX using my default report formatting when no template overrides it."
